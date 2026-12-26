@@ -8,6 +8,9 @@ A self-contained Three.js (r128) first-person 3D virtual reality beach experienc
 
 ## Release Changelog
 
+### v1.0.1 (2026-12-26)
+- **App Icon & PWA Manifest**: Added the Painterly Sunset Cove app icon across `favicon.png` (64×64), `apple-touch-icon.png` (180×180), `icon-192.png` (192×192), and `icon-512.png` (512×512), wired into `index.html` and `manifest.json` for iOS/Android Add-to-Home-Screen support.
+
 ### v1.0.0 (2026-12-26)
 - **Cinematic Poster Title & Zero-Scroll Mobile UI**: Full-bleed poster opening screen with a top-right `?` guide modal and a zero-scroll 4×2 mobile action dock (`Run`, `Sit`, `Kneel`, `Lie`, `Look Down`, `To Ocean`, `Draw`, `Reset`).
 - **First-Person Body & Postures**: Seamless skinned legs, feet, rounded heels, natural toes, curved hands, and shadow-only head/neck; two-stage planted-feet sit-down and stand-up animations; three sitting poses (including palm-planted-on-sand with spread fingers and relaxed cross-legged tailor sit); cervical head-look limits when seated; 3D sand drawing eroded by footsteps, wind, and waves.
